@@ -1,0 +1,220 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+.fa-bars {
+    display: none;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Name highlight */
+.name {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 60px;
+    text-align: center;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+/* Project description */
+.project-desc {
+    display: none;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+.card.active .project-desc {
+    display: block;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+/* Hero icon */
+.hero-icon {
+    font-size: 60px;
+    margin-bottom: 10px;
+    animation: bounce 1.5s infinite;
+}
+
+/* Bounce animation */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+/* HERO UPGRADE */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Floating shapes */
+.shapes span {
+    position: absolute;
+    display: block;
+    width: 20px;
+    height: 20px;
+    background: rgba(255,255,255,0.3);
+    animation: float 10s linear infinite;
+    border-radius: 50%;
+}
+
+.shapes span:nth-child(1) { top: 20%; left: 10%; }
+.shapes span:nth-child(2) { top: 60%; left: 80%; }
+.shapes span:nth-child(3) { top: 40%; left: 50%; }
+.shapes span:nth-child(4) { top: 80%; left: 20%; }
+
+/* Floating animation */
+@keyframes float {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-1000px); }
+}
+
+/* Title styling */
+.title {
+    font-size: 2.5rem;
+    text-align: center;
+}
+
+/* Glowing name */
+.name {
+    background: linear-gradient(to right, #ffcc00, #ff5733);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+}
+
+/* Button upgrade */
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ffcc00;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.1);
+}
+
+/* Hire message */
+.hire-msg {
+    display: none;
+    margin-top: 15px;
+    background: white;
+    color: black;
+    padding: 10px;
+    border-radius: 8px;
+    width: 250px;
+}
+
+/* Footer */
+footer {
+    background: #141e30;
+    color: white;
+    padding: 10px;
+}
+
+/* Mobile */
+@media(max-width: 768px) {
+    .fa-bars {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background: #141e30;
+        position: absolute;
+        top: 50px;
+        right: 0;
+        width: 200px;
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+}

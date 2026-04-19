@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prerna Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>✨ Prerna</h2>
+    <i class="fas fa-bars" onclick="toggleMenu()"></i>
+
+    <ul id="menu">
+        <li><a href="#about">🙋‍♀️ About</a></li>
+        <li><a href="#skills">💻 Skills</a></li>
+        <li><a href="#projects">📂 Projects</a></li>
+        <li><a href="#contact">📞 Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+
+    <!-- Floating shapes -->
+    <div class="shapes">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Icon -->
+    <div class="hero-icon">👩‍💻</div>
+
+    <h1 class="title">
+        Hi 👋, I'm <span class="name">Prerna Sukale</span>
+    </h1>
+
+    <p>💻 Future Software Engineer | 🚀 Web Developer</p>
+
+    <button onclick="showHireMessage()">📩 Hire Me</button>
+
+    <p id="hireMsg" class="hire-msg">
+        Thank you for your interest! 😊  
+        I am available for internships and projects. Let's connect!
+    </p>
+
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>💻 Skills</h2>
+    <div class="cards">
+        <div class="card"><i class="fab fa-html5"></i> HTML</div>
+        <div class="card"><i class="fab fa-css3-alt"></i> CSS</div>
+        <div class="card"><i class="fab fa-js"></i> JavaScript</div>
+        <div class="card"><i class="fab fa-python"></i> Python</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>📂 Projects</h2>
+
+    <div class="cards">
+        <div class="card" onclick="toggleProject(this)">
+            🛒 Clothing Website
+            <p class="project-desc">An e-commerce website with product listing, cart and payment system.</p>
+        </div>
+
+        <div class="card" onclick="toggleProject(this)">
+            🌐 Portfolio Website
+            <p class="project-desc">A responsive personal portfolio built using HTML, CSS and JavaScript.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>📞 Contact:8010773604</h2>
+    <p>📧 Email: <b>preranasukale@gmail.com</b></p>
+</section>
+
+<footer>
+    <p>✨ Made with ❤️ by Prerna</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
